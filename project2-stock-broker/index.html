@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Broker Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-container">
+      <div class="login-card">
+        <div class="login-header">
+          <h1>📈 Stock Broker</h1>
+          <p>Welcome back! Please sign in to your account.</p>
+        </div>
+        <form id="loginForm" class="login-form">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              required
+              placeholder="Enter your email"
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              required
+              placeholder="Enter your password"
+            />
+          </div>
+          <button type="submit" class="login-btn">Sign In</button>
+        </form>
+        <div class="demo-accounts">
+          <p>Demo Accounts:</p>
+          <div class="demo-buttons">
+            <button class="demo-btn" data-email="john@example.com">
+              John Doe
+            </button>
+            <button class="demo-btn" data-email="jane@example.com">
+              Jane Smith
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Screen -->
+    <div id="dashboardScreen" class="dashboard-container" style="display: none">
+      <header class="dashboard-header">
+        <div class="header-left">
+          <h1>📈 Stock Broker Dashboard</h1>
+          <span id="userEmail" class="user-email"></span>
+        </div>
+        <div class="header-right">
+          <span id="lastUpdate" class="last-update"></span>
+          <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+      </header>
+
+      <main class="dashboard-main">
+        <div class="subscription-section">
+          <h2>Subscribe to Stocks</h2>
+          <div class="stock-selector">
+            <select id="stockSelect" class="stock-dropdown">
+              <option value="">Select a stock to subscribe</option>
+              <option value="GOOG">Google (GOOG)</option>
+              <option value="TSLA">Tesla (TSLA)</option>
+              <option value="AMZN">Amazon (AMZN)</option>
+              <option value="META">Meta (META)</option>
+              <option value="NVDA">NVIDIA (NVDA)</option>
+            </select>
+            <button id="subscribeBtn" class="subscribe-btn">Subscribe</button>
+          </div>
+        </div>
+
+        <div class="portfolio-section">
+          <h2>Your Portfolio</h2>
+          <div id="portfolioGrid" class="portfolio-grid">
+            <div class="no-stocks">
+              <p>
+                No stocks subscribed yet. Subscribe to stocks to see live
+                prices!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="market-status">
+          <div class="status-indicator">
+            <span class="status-dot active"></span>
+            <span>Market Open - Live Updates</span>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

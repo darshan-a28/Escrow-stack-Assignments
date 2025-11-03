@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 40px;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+    margin-right: 12px;
+}
+
+.logo span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-menu {
+    flex: 1;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nav-item:hover {
+    background-color: #34495e;
+}
+
+.nav-item.active {
+    background-color: #3498db;
+}
+
+.nav-icon {
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+.logout {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-top: 1px solid #34495e;
+    transition: background-color 0.2s;
+}
+
+.logout:hover {
+    background-color: #34495e;
+}
+
+/* Main Content Styles */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.dropdowns {
+    display: flex;
+    gap: 20px;
+}
+
+.dropdown {
+    padding: 12px 16px;
+    border: 2px solid #e1e8ed;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    cursor: pointer;
+    min-width: 180px;
+}
+
+.dropdown:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Balance Section */
+.balance-section {
+    margin-bottom: 40px;
+}
+
+.balance-card {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #27ae60;
+}
+
+.balance-icon {
+    font-size: 24px;
+    margin-right: 16px;
+}
+
+.balance-info h3 {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.balance-amount {
+    font-size: 24px;
+    font-weight: 600;
+    color: #27ae60;
+}
+
+/* Loads Section */
+.loads-section h4 {
+    margin-bottom: 20px;
+    color: #666;
+    font-weight: 400;
+}
+
+.loads-table {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e1e8ed;
+}
+
+th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+}
+
+.credit-positive {
+    color: #27ae60;
+}
+
+.credit-negative {
+    color: #e74c3c;
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 40px;
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-content {
+        padding: 25px;
+        margin: 15px;
+    }
+
+    .dropdown {
+        min-width: 150px;
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px 0;
+    }
+
+    .logo {
+        padding: 0 15px;
+        margin-bottom: 20px;
+    }
+
+    .nav-item {
+        padding: 12px 15px;
+    }
+
+    .logout {
+        padding: 12px 15px;
+    }
+
+    .main-content {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .header {
+        justify-content: center;
+        margin-bottom: 25px;
+    }
+
+    .dropdowns {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .dropdown {
+        width: 100%;
+        min-width: auto;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .balance-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .balance-icon {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .loads-table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 8px 4px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .loads-table {
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    .loads-section h4 {
+        font-size: 16px;
+        text-align: center;
+    }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+    .main-content {
+        margin: 5px;
+        padding: 15px;
+    }
+
+    .logo span {
+        font-size: 16px;
+    }
+
+    .nav-item {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .balance-amount {
+        font-size: 20px;
+    }
+
+    .balance-info h3 {
+        font-size: 14px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 6px 2px;
+    }
+
+    .dropdown {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .no-data {
+        padding: 20px;
+        font-size: 14px;
+    }
+}
+
+/* Large screen styles */
+@media (min-width: 1200px) {
+    .sidebar {
+        width: 280px;
+    }
+
+    .main-content {
+        padding: 40px;
+        margin: 25px;
+    }
+
+    .dropdown {
+        min-width: 200px;
+    }
+}

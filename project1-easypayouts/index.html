@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyPayouts - Load Screen</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="logo">
+          <img
+            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDEwSDE1TDI1IDIwSDE1TDEwIDEwWiIgZmlsbD0iI0ZGNjUzMyIvPgo8cGF0aCBkPSJNMTUgMjBIMjVMMzAgMzBIMjBMMTUgMjBaIiBmaWxsPSIjRkY2NTMzIi8+Cjwvc3ZnPgo="
+            alt="EasyPayouts"
+          />
+          <span>EasyPayouts</span>
+        </div>
+        <nav class="nav-menu">
+          <div class="nav-item active">
+            <span class="nav-icon">📊</span>
+            <span>Loads</span>
+          </div>
+          <div class="nav-item">
+            <span class="nav-icon">📈</span>
+            <span>Statements</span>
+          </div>
+          <div class="nav-item">
+            <span class="nav-icon">💳</span>
+            <span>Transactions</span>
+          </div>
+        </nav>
+        <div class="logout">
+          <span class="nav-icon">🚪</span>
+          <span>Logout</span>
+        </div>
+      </div>
+
+      <div class="main-content">
+        <div class="header">
+          <div class="dropdowns">
+            <select id="companySelect" class="dropdown">
+              <option value="">Company Name</option>
+            </select>
+            <select id="accountSelect" class="dropdown">
+              <option value="">Account Name</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="balance-section">
+          <div class="balance-card">
+            <div class="balance-icon">💰</div>
+            <div class="balance-info">
+              <h3>Available Balance</h3>
+              <div class="balance-amount" id="balanceAmount">₹ 0.00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="loads-section">
+          <h4>Latest Loads are displayed here</h4>
+          <div class="loads-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Credit</th>
+                  <th>A/c Balance</th>
+                  <th>UTR/RRN</th>
+                  <th>A/c No API</th>
+                </tr>
+              </thead>
+              <tbody id="loadsTableBody">
+                <tr>
+                  <td colspan="5" class="no-data">
+                    Select a company and account to view loads
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
